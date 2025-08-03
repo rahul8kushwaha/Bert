@@ -1,0 +1,18 @@
+AddAndNorm: 'add : x+f(x)
+
+  layer_normalization : LayerNorm(dv)'
+Embedding: 'Embedding(
+
+  (word_embedding : Linear(vocab_size,dmodel))
+
+  (positional_enocoding : Linear(context_size,dmodel))
+
+  (sentence_embedding : Linear(2,dmodel))
+
+  '
+FFN: 'FFN : Linear(dv,dv)'
+SelfAttention: 'query : Linear(dmodel,dk)
+
+  key : Linear(dmodel,dk)
+
+  value : Linear(dmodel,dv)'
